@@ -52,7 +52,7 @@
 ### 方式一：一行命令（推荐）
 
 ```bash
-npx skills add <your-github-username>/benyang-skill
+npx skills add withsage/benyang-skill
 ```
 
 ### 方式二：手动安装
@@ -64,7 +64,7 @@ npx skills add <your-github-username>/benyang-skill
 | Codex CLI | `~/.codex/skills/benyang-skill/` |
 
 ```bash
-git clone https://github.com/<your-github-username>/benyang-skill ~/.cursor/skills/benyang-skill
+git clone https://github.com/withsage/benyang-skill ~/.cursor/skills/benyang-skill
 ```
 
 ### 使用
